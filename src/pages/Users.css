@@ -1,0 +1,166 @@
+.users-page {
+  padding: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.users-header {
+  margin-bottom: 32px;
+}
+
+.users-header h1 {
+  margin: 0 0 8px 0;
+  font-size: 32px;
+  color: #333;
+}
+
+.users-subtitle {
+  margin: 0;
+  font-size: 14px;
+  color: #666;
+}
+
+.users-controls {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.users-search {
+  flex: 1;
+  min-width: 200px;
+  position: relative;
+  display: flex;
+}
+
+.users-search__input {
+  width: 100%;
+  padding: 10px 16px 10px 16px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: border-color 0.2s ease;
+}
+
+.users-search__input:focus {
+  outline: none;
+  border-color: #1976d2;
+  box-shadow: 0 0 0 3px rgba(25, 118, 210, 0.1);
+}
+
+.users-search__clear {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #999;
+  font-size: 18px;
+  padding: 4px 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.users-search__clear:hover {
+  color: #333;
+}
+
+.users-layout-toggle {
+  display: flex;
+  gap: 8px;
+}
+
+.layout-btn {
+  padding: 8px 16px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: white;
+  color: #333;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.layout-btn:hover {
+  border-color: #1976d2;
+  color: #1976d2;
+}
+
+.layout-btn.active {
+  background: #1976d2;
+  color: white;
+  border-color: #1976d2;
+}
+
+.users-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.users-grid--full {
+  grid-template-columns: 1fr;
+}
+
+.users-grid--compact {
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+}
+
+.users-empty {
+  text-align: center;
+  padding: 48px 24px;
+  color: #999;
+}
+
+.users-loading,
+.users-error {
+  text-align: center;
+  padding: 48px 24px;
+  font-size: 16px;
+}
+
+.users-error {
+  color: #d32f2f;
+}
+
+@media (max-width: 768px) {
+  .users-page {
+    padding: 16px;
+  }
+
+  .users-header h1 {
+    font-size: 24px;
+  }
+
+  .users-controls {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .users-search {
+    min-width: auto;
+  }
+
+  .users-layout-toggle {
+    width: 100%;
+  }
+
+  .layout-btn {
+    flex: 1;
+  }
+
+  .users-grid--compact {
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .users-grid--compact {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
